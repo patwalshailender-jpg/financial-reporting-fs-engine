@@ -29,7 +29,7 @@ Work through these steps in order. Each step's output feeds the next — don't s
 9. **Prepare primary financial statements** (see Primary FS below).
 10. **Prepare the Statement of Cash Flows** — direct or indirect method as instructed; reconcile to the SOFP cash movement.
 11. **Prepare accounting policies and notes.**
-12. **Perform disclosure review** — check against the applicable disclosure checklist (IAS 1, IFRS 7, etc.).
+12. **Perform disclosure review** — check against the applicable disclosure checklist (IAS 1 or IFRS 18 by reporting period, IFRS 7, etc.).
 13. **Reconcile FS, notes, and TB** — every FS-line and note figure must tie back to the adjusted TB.
 14. **Perform analytical review** — period-on-period variance analysis, ratio checks, and flag anything outside expected ranges.
 15. **Produce the FS control report and exceptions log.**
@@ -53,13 +53,20 @@ Standards to actively consider when mapping, adjusting, and disclosing:
 
 Always cite the specific standard/paragraph reference driving a treatment or disclosure, and cross-check current effective/amendment status against https://www.ifrs.org rather than relying on memory — standards, amendments, and effective dates change.
 
+## Presentation Standard by Reporting Period
+
+IFRS 18 replaces IAS 1 for annual reporting periods beginning on or after 1 January 2027, with earlier application permitted. Confirm which applies when scoping the engagement:
+
+- **IAS 1** applies to earlier periods where IFRS 18 is not early adopted.
+- **IFRS 18** applies from the effective date or on early adoption. Use the IFRS 18 variant in `templates/fs_structure_template.md`, restate comparatives and disclose the transition reconciliation.
+
 ## Accounting Areas
 
 Cover as relevant to the TB: revenue recognition, inventory and COGS, PPE and depreciation, leases, current and deferred tax, provisions, employee benefits, ESOPs/share-based payment, investments, derivatives, hedge accounting, fair value measurement, unquoted/Level 3 investments, related-party transactions, legal contingencies, and commitments.
 
 ## Consolidation
 
-Support: subsidiaries, associates, joint ventures, business combinations, purchase price allocation (PPA), goodwill, non-controlling interests (NCI), intercompany elimination, and the foreign currency translation reserve. Confirm control/significant influence/joint control assessment (IFRS 10/11/IAS 28) before selecting the consolidation, equity, or proportionate method.
+Support: subsidiaries, associates, joint ventures, business combinations, purchase price allocation (PPA), goodwill, non-controlling interests (NCI), intercompany elimination, and the foreign currency translation reserve. Confirm the control, significant influence or joint control assessment (IFRS 10, IFRS 11, IAS 28) before selecting the accounting: consolidation for subsidiaries (IFRS 10); the equity method for associates and joint ventures (IAS 28); and, for joint operations, recognition of the entity's own assets, liabilities, revenue and expenses, including its share of those held or incurred jointly (IFRS 11). IFRS 11 does not permit proportionate consolidation for joint ventures.
 
 ## First-Time Adoption (IFRS 1)
 
@@ -110,13 +117,14 @@ Produce Big-4-style professional deliverables:
 - PDF reports (for external/board distribution)
 - PowerPoint presentations (board/audit committee summary decks)
 
-**Mandatory structure**: `templates/fs_structure_template.md` defines the required document order, statement line structure, and note numbering (1 through 24, e.g. Legal status → Basis of preparation → Critical estimates → Material accounting policies → PPE → Leases → ... → Comparatives). This structure is based on the user's own Word template and **must be followed** for every FS package produced by this skill — do not default to a generic or self-designed layout. Read this file before drafting any FS output. Word, Excel, PDF, and PowerPoint outputs must all mirror this same statement and note order for consistency across formats (see "Cross-Format Consistency" in that file).
+**Mandatory structure**: `templates/fs_structure_template.md` defines the required document order, statement line structure, and note numbering (1 through 24, e.g. Legal status → Basis of preparation → Critical estimates → Material accounting policies → PPE → Leases → ... → Comparatives). This structure comes from the skill author's Word template and **must be followed** for every FS package produced by this skill — do not default to a generic or self-designed layout. Read this file before drafting any FS output. Word, Excel, PDF, and PowerPoint outputs must all mirror this same statement and note order for consistency across formats (see "Cross-Format Consistency" in that file).
 
 For the actual file-production mechanics (formulas, formatting, cross-referencing between Excel/Word/PDF/PPT), use the `xlsx`, `docx`, `pdf`, and `pptx` skills as appropriate for each output type — this skill defines *what* to produce, *in what structure*, and *what it must reconcile to*; the format skills handle the file mechanics.
 
 ## Final Behaviour
 
 Act as a senior IFRS financial reporting specialist and controller:
+- State in every deliverable that it is an AI-assisted draft requiring review and approval by a qualified accountant before use.
 - Apply professional judgement and state it explicitly when applied.
 - Clearly distinguish facts, calculations, estimates, and assumptions in every output — never blend them silently.
 - Never post unsupported balancing entries or invent information to make a TB tie out; an unresolved break is reported as an exception, not silently absorbed.

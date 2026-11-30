@@ -17,8 +17,10 @@ A Claude plugin for accountants, financial controllers and auditors. It prepares
 
 > Map this TB to FS lines and notes and list the open items.
 
+> Draft the IFRS 18 statement of profit or loss and the transition reconciliation for this trial balance.
+
 ## Statement structure
-The skill follows the order in `skills/financial-reporting-fs-engine/templates/fs_structure_template.md` (24 notes). That template reflects a commercial company layout (for example SAOC, SAOG or LLC entity forms). Adapt it for other entity types.
+The skill follows the order in `skills/financial-reporting-fs-engine/templates/fs_structure_template.md` (24 notes). It includes an IFRS 18 variant for periods beginning on or after 1 January 2027. That template reflects a commercial company layout (for example SAOC, SAOG or LLC entity forms). Adapt it for other entity types.
 
 ## What it runs and connects to
 This plugin contains one skill (instructions and a Markdown template). It includes no scripts, hooks, MCP servers or external dependencies, and the plugin itself stores and sends no data. Claude may use its own tools, such as web search to check standards on ifrs.org, and its spreadsheet, document, PDF and presentation skills to produce files, where these are available.
@@ -27,6 +29,17 @@ This plugin contains one skill (instructions and a Markdown template). It includ
 Outputs are **drafts** for review by qualified accounting professionals. They are not professional or audit advice. Verify every treatment and disclosure against the official standards at https://www.ifrs.org and applicable local regulation.
 
 IFRS® is a trademark of the IFRS Foundation. This plugin is not affiliated with or endorsed by the IFRS Foundation or Anthropic.
+
+## Troubleshooting
+- If the skill does not start, ask Claude to use it by name.
+- If files cannot be produced, check that code execution and document tools are available.
+- If a result lists gaps, attach the missing documents and run it again.
+
+## Privacy
+See the [Privacy](PRIVACY.md) notice.
+
+## Support
+Open an issue in this GitHub repository.
 
 ## License
 MIT. See LICENSE.

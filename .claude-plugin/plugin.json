@@ -1,9 +1,24 @@
 {
   "name": "financial-reporting-fs-engine",
   "displayName": "Financial Reporting FS Engine",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Prepares and reviews draft IFRS financial statements from a trial balance: mapping, adjustments, consolidation, primary statements, notes, reconciliations and audit-trail registers.",
-  "author": { "name": "Shailender Patwal" },
+  "author": {
+    "name": "Shailender Patwal"
+  },
   "license": "MIT",
-  "keywords": ["ifrs", "financial-statements", "trial-balance", "consolidation", "disclosures", "audit", "financial-reporting"]
+  "keywords": [
+    "ifrs",
+    "financial-statements",
+    "trial-balance",
+    "consolidation",
+    "disclosures",
+    "audit",
+    "financial-reporting"
+  ],
+  "repository": "https://github.com/patwalshailender-jpg/financial-reporting-fs-engine",
+  "homepage": "https://github.com/patwalshailender-jpg/financial-reporting-fs-engine",
+  "supportUrl": "https://github.com/patwalshailender-jpg/financial-reporting-fs-engine/issues",
+  "privacyPolicyUrl": "https://github.com/patwalshailender-jpg/financial-reporting-fs-engine/blob/main/PRIVACY.md",
+  "icon": ".claude-plugin/icon.png"
 }

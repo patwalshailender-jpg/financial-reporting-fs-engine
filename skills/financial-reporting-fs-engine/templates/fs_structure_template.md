@@ -1,6 +1,6 @@
 # FS Structure Template (Word-based)
 
-This is the mandatory structure and page order for financial statements produced by this skill, based on the user's own Word template. Use this structure — not a generic default — for every FS package, and mirror it consistently across Word, Excel, PDF, and PowerPoint outputs.
+This is the mandatory structure and page order for financial statements produced by this skill, based on the skill author's Word template. The structure below follows IAS 1; for IFRS 18 periods, apply the IFRS 18 variant at the end of this file. Use this structure — not a generic default — for every FS package, and mirror it consistently across Word, Excel, PDF, and PowerPoint outputs.
 
 **Do not populate this structure with the figures shown as examples below** — those are illustrative line items only, describing *what* goes on each statement/note, not client data. Every figure in an actual deliverable must come from the client's TB/GL/supporting schedules.
 
@@ -82,3 +82,28 @@ When generating Excel, PDF, and PowerPoint versions of the same FS package:
 - **PowerPoint**: a board/audit-committee summary deck — one slide per primary statement (condensed) plus a slide summarising key notes/exceptions; slide order follows the same statement sequence (SOFP → SOCI → SOCIE → SCF → key notes), not a reordering for narrative effect.
 
 Use the `docx`, `xlsx`, `pdf`, and `pptx` skills respectively for the file-production mechanics; this file governs structure and ordering only.
+
+## IFRS 18 Variant
+
+Apply for annual reporting periods beginning on or after 1 January 2027, or on early adoption. Verify detailed requirements and paragraph references against the standard at https://www.ifrs.org. Everything above applies except as changed here.
+
+### Statement of Profit or Loss
+
+For an entity without specified main business activities:
+
+| Category | Lines and subtotals |
+| --- | --- |
+| Operating | Revenue; Cost of sales; Gross profit; Other operating income; General and administration; Selling and distribution; **Operating profit** |
+| Investing | Share of profit of equity-accounted associates and joint ventures; Income from cash, cash equivalents and other investments; **Profit before financing and income taxes** |
+| Financing | Interest on borrowings and lease liabilities; Other financing items; **Profit before income taxes** |
+| Income taxes and discontinued operations | Income tax; Profit from continuing operations; Discontinued operations; **Profit for the period** |
+
+Entities that invest in assets or provide financing to customers as a main business activity classify some of these items differently. Assess this first and record the judgement.
+
+### Other changes
+
+- **Statement of Financial Position:** present goodwill as a separate line item.
+- **Statement of Cash Flows:** start the indirect method from operating profit. For entities without specified main business activities, interest and dividends paid are financing cash flows, and interest and dividends received are investing cash flows.
+- **Management-defined performance measures:** where used in public communications, add a single note with definitions and reconciliations to the nearest IFRS subtotal or total. Number it after Note 24 or renumber consecutively.
+- **Aggregation and disaggregation:** review line items and note analysis against the IFRS 18 principles, including expense disclosures by nature where expenses are presented by function.
+- **Transition (Note 2):** restate comparatives and reconcile the previously presented statement of profit or loss to the IFRS 18 presentation.
