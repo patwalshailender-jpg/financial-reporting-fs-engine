@@ -1,0 +1,9 @@
+{
+  "name": "financial-reporting-fs-engine",
+  "displayName": "Financial Reporting FS Engine",
+  "version": "1.0.0",
+  "description": "Prepares and reviews draft IFRS financial statements from a trial balance: mapping, adjustments, consolidation, primary statements, notes, reconciliations and audit-trail registers.",
+  "author": { "name": "Shailender Patwal" },
+  "license": "MIT",
+  "keywords": ["ifrs", "financial-statements", "trial-balance", "consolidation", "disclosures", "audit", "financial-reporting"]
+}
