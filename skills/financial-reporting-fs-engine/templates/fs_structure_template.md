@@ -85,7 +85,7 @@ Use the `docx`, `xlsx`, `pdf`, and `pptx` skills respectively for the file-produ
 
 ## IFRS 18 Variant
 
-Apply for annual reporting periods beginning on or after 1 January 2027, or on early adoption. Verify detailed requirements and paragraph references against the standard at https://www.ifrs.org. Everything above applies except as changed here.
+Apply for annual reporting periods beginning on or after 1 January 2027, or on early adoption. Verify detailed requirements and paragraph references against the standard at the IFRS Foundation website. Everything above applies except as changed here.
 
 ### Statement of Profit or Loss
 

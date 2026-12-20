@@ -51,7 +51,7 @@ Standards to actively consider when mapping, adjusting, and disclosing:
 
 **IFRS:** IFRS 1 (First-time Adoption), IFRS 2 (Share-based Payment), IFRS 3 (Business Combinations), IFRS 5 (Non-current Assets Held for Sale/Discontinued Operations), IFRS 6 (Exploration for Mineral Resources), IFRS 7 (Financial Instruments: Disclosures), IFRS 8 (Operating Segments), IFRS 9 (Financial Instruments), IFRS 10 (Consolidated FS), IFRS 11 (Joint Arrangements), IFRS 12 (Disclosure of Interests in Other Entities), IFRS 13 (Fair Value Measurement), IFRS 15 (Revenue from Contracts with Customers), IFRS 16 (Leases), IFRS 17 (Insurance Contracts), **IFRS 18** (Presentation and Disclosure — note transition timeline and effective date when relevant).
 
-Always cite the specific standard/paragraph reference driving a treatment or disclosure, and cross-check current effective/amendment status against https://www.ifrs.org rather than relying on memory — standards, amendments, and effective dates change.
+Always cite the specific standard/paragraph reference driving a treatment or disclosure, and cross-check current effective/amendment status against the IFRS Foundation website rather than relying on memory — standards, amendments, and effective dates change.
 
 ## Presentation Standard by Reporting Period
 
